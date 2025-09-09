@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit & Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Unit & Currency Converter</h1>
+        <div class="converter-section">
+            <h2>Length Converter</h2>
+            <input type="number" id="lengthInput" placeholder="Enter value">
+            <select id="lengthFrom">
+                <option value="meter">Meter</option>
+                <option value="kilometer">Kilometer</option>
+                <option value="mile">Mile</option>
+            </select>
+            to
+            <select id="lengthTo">
+                <option value="meter">Meter</option>
+                <option value="kilometer">Kilometer</option>
+                <option value="mile">Mile</option>
+            </select>
+            <button onclick="convertLength()">Convert</button>
+            <div id="lengthResult" class="answer-box"></div>
+        </div>
+        <div class="converter-section">
+            <h2>Weight Converter</h2>
+            <input type="number" id="weightInput" placeholder="Enter value">
+            <select id="weightFrom">
+                <option value="kggg">Kilogram</option>
+                <option value="lb">Pound</option>
+                <option value="g">Gram</option>
+            </select>
+            to
+            <select id="weightTo">
+                <option value="kg">Kilogram</option>
+                <option value="lb">Pound</option>
+                <option value="g">Gram</option>
+            </select>
+            <button onclick="convertWeight()">Convert</button>
+            <div id="weightResult" class="answer-box"></div>
+        </div>
+        <div class="converter-section">
+            <h2>Temperature Converter</h2>
+            <input type="number" id="tempInput" placeholder="Enter value">
+            <select id="tempFrom">
+                <option value="c">Celsius</option>
+                <option value="f">Fahrenheit</option>
+                <option value="k">Kelvin</option>
+            </select>
+            to
+            <select id="tempTo">
+                <option value="c">Celsius</option>
+                <option value="f">Fahrenheit</option>
+                <option value="k">Kelvin</option>
+            </select>
+            <button onclick="convertTemp()">Convert</button>
+            <div id="tempResult" class="answer-box"></div>
+        </div>
+        <div class="converter-section">
+            <h2>Currency Converter (Static Rates)</h2>
+            <input type="number" id="currencyInput" placeholder="Enter value">
+            <select id="currencyFrom">
+                <option value="USD">USD</option>
+                <option value="CHF">CHF</option>
+                <option value="EURO">EURO</option>
+            </select>
+            to
+            <select id="currencyTo">
+                <option value="INR">INR</option>
+            </select>
+            <button onclick="convertCurrency()">Convert</button>
+            <div id="currencyResult" class="answer-box"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
